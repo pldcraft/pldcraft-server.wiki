@@ -1,0 +1,1 @@
+pldcraft will have its own game launcher used for game updates, user authentication, graphics settings, and singleplayer content pack downloads.
