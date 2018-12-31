@@ -1,0 +1,3 @@
+pldcraft's graphics engine is based on the Vulkan API, and tentatively the vulkano-rs bindings. We considered supporting OpenGL either instead or as well, but did not find a compelling case to do so (despite the lack of Nouveau support as of December 2018), given that @Qro and @LokkoAndreas appear to have the technical knowledge and skill to be able to provide a Vulkan backend.
+
+The internal representation of the world for the sake of graphics is k-d trees, which appear to also be a useful data structure for the world representation.
