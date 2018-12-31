@@ -10,3 +10,5 @@ Being made by programming language design people, pldcraft's main goal is to pro
 * Maintain good performance under high load, while keeping the load low in the first place
 
 Our goal is not to be a feature-for-feature replica of Minecraft, our primary focus being the engine instead. However, we intend to implement a featureset similar to infdev initially, for the sake of testing.
+
+pldcraft supports Linux and Windows, but in principle, supporting any platform that supports both Rust and Vulkan shouldn't be too difficult. Any contributor willing to maintain a port to another OS, such as OS X, would be welcome to do so.
