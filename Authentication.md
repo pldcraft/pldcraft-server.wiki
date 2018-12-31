@@ -1,0 +1,1 @@
+pldcraft will have a centralized but optional user account server to make it more difficult to evade bans and easier to verify identities across server boundaries.
