@@ -1,0 +1,7 @@
+There has been a mechanism proposed for how the engine handles the translation of intent (behaviors) into actual modifications to state.
+
+Functionally speaking, we remove the capacity for implementations of game mechanics to take mutable references to game objects directly. Instead, behaviors are processed in parallel on an immutable copy of the game state, and emit declarations of intent for changes. The generated intents are then interpreted, taking into consideration which intents affect the same entities, to determine the net modifications to the game state. The resultant delta is then applied to the game state, and, when applicable, sent to clients over the network. It is likely that intents which are obviously unrelated can be applied in parallel in addition to having been produced in parallel.
+
+Intents ought to be able to declare their dependency on other intents as well, in terms of both sequence and outcome. This could perhaps be related to event handling, but that needs further investigation.
+
+This mechanism makes it easy to make the core game engine highly parallel, determine what needs to be sent to clients, and define the resultant behavior of multiple intents applied to the same subject. It is also the proposed basis for the scripting language: listen for events, generate intents in parallel, sequence intents.
