@@ -1,7 +1,7 @@
 pldcraft programmers:
 * AndreasLokko (LokkoAndreas on Discord): potentially the simulation
 * aolko: game content scripting
-* jammar (lijero on Discord)
+* lijero
 * Krovius (Qro on Discord): client lead, graphics
 * swordglowsblue: game launcher, game storage
 * VermillionAzure: server lead candidate
