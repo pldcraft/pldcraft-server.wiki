@@ -1,21 +1,19 @@
-The current pldcraft team consists of:
-* @AndreasLokko (@LokkoAndreas on Discord): graphics experience, unfinished bachelors in physics
-* @aolko
-* @jammar (@lijero on Discord)
-* @Krovius (@Qro on Discord): an experienced graphics programmer, de facto in charge of graphics
-* @MrSmith33
-* @swordglowsblue: Minecraft Forge modder, de facto in charge of the launcher (?)
-* @VermillionAzure: distributed processing, information theory, light type theory
-* @Zekka
+pldcraft programmers:
+* AndreasLokko (LokkoAndreas on Discord): potentially the simulation
+* aolko: game content scripting
+* jammar (lijero on Discord)
+* Krovius (Qro on Discord): client lead, graphics
+* swordglowsblue: game launcher, game storage
+* VermillionAzure: server lead candidate
+* Zekka: auth system, teaching us Rust
 
-Aolko is not currently contributing code, but intends to contribute game content once the scripting language is available.
+pldcraft advisors:
+* jondgoodwin
+* MrSmith33
 
-Lijero is tentatively working on the game protocol.
-
-Qro is in charge of the graphics, and the client as a whole.
-
-Sword is in charge of the launcher and the world storage.
-
-Verm is tentatively in charge of the server project.
-
-Zekka is in charge of the authentication server, should he still be interested in contributing when that time comes.
+Their respective experiences:
+* LokkoAndreas: working and latency-testing on FPS-type game, unfinished bachelors in physics
+* Qro: a whole lot of game development experience, evidently
+* swordglowsblue: Minecraft Forge modding
+* VermillionAzure: works with distributed computing, information theory, light type theory
+* Zekka: rust programming, web development?
